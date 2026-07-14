@@ -1,0 +1,33 @@
+<section class="p-2 md:p-12">
+    <div class="container mx-auto">
+        <div class="w-full md:w-4/5 mx-auto">
+            <p class="text-gray-light uppercase font-semibold mb-2">
+                {{ date format="d/m/Y" }}
+            </p>
+            <h1 class="text-4xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-8">
+                {{ title }}
+            </h1>
+            <div class="text-content">
+                {{ content_section_1 }}
+            </div>
+        </div>
+    </div>
+
+    <div class="container mx-auto mb-12">
+        <img class="w-full mb-4" src="{{ image }}">
+
+        {{if !!picture_reference }}
+        <a class="text-gray-light uppercase font-semibold hover:underline" href="{{picture_reference}}" target="_blank">
+            Picture Reference
+        </a>
+        {{/if}}
+    </div>
+
+    <div class="container mx-auto">
+        <div class="w-full md:w-4/5 mx-auto">
+            <div class="text-content">
+                {{ content_section_2 }}
+            </div>
+        </div>
+    </div>
+</section>

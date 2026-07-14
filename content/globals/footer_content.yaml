@@ -1,0 +1,10 @@
+title: 'Footer Content'
+data:
+  contact_title: 'Contact Us'
+  contact_page: 'entry::cc193d19-d320-4b5f-8bef-549bb6f7f610'
+  contact_text: 'Click here to contact us'
+  content: 'Winch Systems Ltd is the sole official U.K. importer and distributor for the complete range of COME-UP D.C & Hydraulic winches.'
+  accreditations:
+    - accreditations/leea@2x.jpg
+    - accreditations/ISOQAR-Logo@2x.jpg
+  copyright_text: '© 2022 Winch Systems. Company No. 03509897'

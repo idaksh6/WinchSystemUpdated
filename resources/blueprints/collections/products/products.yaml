@@ -1,0 +1,184 @@
+title: Products
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: title
+        field:
+          type: text
+          required: true
+          validate:
+            - required
+      -
+        handle: description
+        field:
+          display: Description
+          type: list
+          icon: list
+          listable: hidden
+      -
+        handle: free_text
+        field:
+          always_show_set_button: false
+          buttons:
+            - bold
+            - italic
+            - removeformat
+            - quote
+            - anchor
+          save_html: true
+          toolbar_mode: fixed
+          link_noopener: false
+          link_noreferrer: false
+          target_blank: false
+          reading_time: false
+          fullscreen: true
+          allow_source: true
+          enable_input_rules: true
+          enable_paste_rules: true
+          display: 'Free text'
+          type: bard
+          icon: bard
+          listable: hidden
+      -
+        handle: images
+        field:
+          mode: grid
+          container: s3_storage
+          folder: product_data/product_images
+          restrict: false
+          allow_uploads: true
+          display: Images
+          type: assets
+          icon: assets
+          listable: hidden
+      -
+        handle: technical_specification_pdf
+        field:
+          mode: grid
+          container: s3_storage
+          folder: product_data/product_pdfs
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Technical Specification PDF'
+          type: assets
+          icon: assets
+          listable: hidden
+          width: 33
+      -
+        handle: parts_pdf
+        field:
+          mode: grid
+          container: s3_storage
+          folder: product_data/product_pdfs
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Parts PDF'
+          type: assets
+          icon: assets
+          listable: hidden
+          width: 33
+      -
+        handle: accessories_pdf
+        field:
+          mode: grid
+          container: s3_storage
+          folder: product_data/product_pdfs
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Accessories PDF'
+          type: assets
+          icon: assets
+          listable: hidden
+          width: 33
+  sidebar:
+    display: Sidebar
+    fields:
+      -
+        handle: slug
+        field:
+          type: slug
+          required: true
+          localizable: true
+          validate:
+            - required
+      -
+        handle: brand
+        field:
+          type: terms
+          taxonomies:
+            - brand
+          display: Brand
+          mode: select
+          listable: hidden
+          max_items: 1
+          validate:
+            - required
+      -
+        handle: part_number
+        field:
+          input_type: text
+          antlers: false
+          display: 'Part Number'
+          type: text
+          icon: text
+          listable: hidden
+      -
+        handle: website_link
+        field:
+          display: 'Website Link'
+          type: link
+          icon: link
+          listable: hidden
+      -
+        handle: product_categories
+        field:
+          type: terms
+          taxonomies:
+            - product_categories
+          display: 'Product Category'
+          mode: select
+          listable: hidden
+          validate:
+            - required
+      -
+        handle: product_industries
+        field:
+          type: terms
+          taxonomies:
+            - industries
+          display: 'Product Industries'
+          mode: select
+          listable: hidden
+      -
+        handle: product_filters
+        field:
+          type: terms
+          taxonomies:
+            - product_filters
+          display: 'Product Filters'
+          mode: select
+      -
+        handle: product_ordering
+        field:
+          display: 'Product Ordering'
+          type: integer
+          icon: integer
+          listable: hidden
+  seo:
+    display: SEO
+    fields:
+      -
+        import: seo
+        prefix: seo_
+      -
+        handle: redirect
+        field:
+          display: Redirect
+          type: link
+          icon: link
+          listable: hidden

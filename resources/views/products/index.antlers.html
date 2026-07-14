@@ -1,0 +1,67 @@
+<section class="pb-40 mt-0 bg-no-repeat bg-bottom-36 bg-contain"
+         style="background-image: url('/images/line-waves.svg')">
+
+    <div class="container mx-auto py-8">
+        <h2 class="text-2xl font-oswald font-bold text-gray-darker uppercase mb-10">
+            Displaying
+            {{results|count}}
+            out of
+            {{ results_total }}
+            products
+        </h2>
+
+        <div class="flex flex-wrap -mx-2 overflow-hidden">
+            <div class="my-2 px-2 w-full overflow-hidden md:w-3/12 mb-10">
+                <div class="p-4 bg-green font-oswald font-bold text-white uppercase text-xl">
+                    Filter {{ taxonomy:brand slug:is=brand_id }} {{title}} {{ /taxonomy:brand }} winch
+                </div>
+                <div class="bg-white p-4">
+                    <form id="filter-form">
+                        {{ product_filters }}
+                        <div class="mb-2">
+                            <label class="font-semibold hover:cursor-pointer group align-middle">
+                                <input
+                                    class="submittable border-green-light rounded text-green shadow-sm mr-2 focus:ring-offset-0 focus:ring-green"
+                                    type="checkbox" name="product_filters[]" value="{{slug}}"
+                                    {{ if (get:product_filters|contains:slug) }}checked="checked" {{ /if }} />
+                                <p class="align-middle inline-block group-hover:underline">{{title}}</p>
+                            </label>
+                        </div>
+                        {{ /product_filters }}
+                    </form>
+                </div>
+            </div>
+
+            <div class="my-2 px-2 w-full overflow-hidden md:w-9/12">
+
+                <div class="flex flex-wrap -mx-2 overflow-hidden mb-12">
+                    {{ results sort="product_ordering:asc" }}
+                    <a class="fade-in px-4 lg:px-8 mb-2 w-1/2 overflow-hidden md:w-1/3 text-center mb-8"
+                       href="/category/{{category_id}}/{{brand_id}}/{{slug}}">
+                        <div
+                            class="w-full h-44 p-4 bg-white mb-3 rounded hover:p-6 transition-all duration-200 ease-in-out">
+                               <div class="w-full h-full bg-white bg-contain bg-no-repeat bg-center"
+                                   style="background-image: url('{{ images:0:url }}')">
+                            </div>
+                        </div>
+                        <div class="font-bold">
+                            {{title}}
+                        </div>
+                    </a>
+                    {{ /results }}
+                </div>
+<!--                {{links}}-->
+            </div>
+        </div>
+    </div>
+</section>
+
+{{ partial:page_scripts }}
+<script>
+    $(function () {
+        $(".submittable").change(function () {
+            $("#filter-form").submit();
+        });
+    });
+</script>
+{{ /partial:page_scripts }}

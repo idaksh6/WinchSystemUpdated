@@ -1,0 +1,27 @@
+{{ if head_tags:apple_touch_icon }}
+<link rel="apple-touch-icon" sizes="180x180" href="{{head_tags:apple_touch_icon}}">
+{{ /if }}
+{{ if head_tags:icon_32 }}
+<link rel="icon" type="image/png" sizes="32x32" href="{{head_tags:icon_32}}">
+{{ /if }}
+{{ if head_tags:icon_16 }}
+<link rel="icon" type="image/png" sizes="16x16" href="{{head_tags:icon_16}}">
+{{ /if }}
+{{ if head_tags:manifest }}
+<link rel="manifest" href="{{head_tags:manifest}}">
+{{ /if }}
+{{ if head_tags:mask_icon }}
+<link rel="mask-icon" href="{{head_tags:mask_icon}}" color="{{head_tags:mask_color}}">
+{{ /if }}
+{{ if head_tags:shortcut_icon }}
+<link rel="shortcut icon" href="{{head_tags:shortcut_icon}}">
+{{ /if }}
+{{ if head_tags:ms_tile_color }}
+<meta name="msapplication-TileColor" content="{{head_tags:ms_tile_color}}">
+{{ /if }}
+{{ if head_tags:ms_config }}
+<meta name="msapplication-config" content="{{head_tags:ms_config}}">
+{{ /if }}
+{{ if head_tags:theme_color }}
+<meta name="theme-color" content="{{head_tags:theme_color}}">
+{{ /if }}

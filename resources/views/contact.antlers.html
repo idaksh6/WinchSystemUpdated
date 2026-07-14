@@ -1,0 +1,80 @@
+<section class="py-2 md:py-20 mt-0">
+    <div class="md:container mx-auto">
+        <div class="flex flex-wrap sm:flex-row relative">
+            <div class="w-full sm:w-1/2 p-6 mt-6 contact-form">
+                <h1 class="text-4xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-16">
+                    {{ contact_form_title }}
+                </h1>
+
+                {{ form:contact_us }}
+                {{ if success }}
+                <div class="text-green">
+                    <p>Thank you for your enquiry.</p>
+                </div>
+                {{ else }}
+
+                {{ fields }}
+
+                <label class="font-semibold text-gray">{{ display }}</label>
+                <div class="mt-1">{{ field }}</div>
+
+                {{ if error }}
+                <p class="text-red">{{ error }}</p>
+                {{ /if }}
+                {{ /fields }}
+
+                <button type="submit"
+                        class="mt-3 w-full py-3 bg-green rounded text-center text-white uppercase font-bold text-sm hover:bg-green-dark transition-all duration-200 ease-in-out">
+                    Enquire
+                </button>
+                {{ /if }}
+
+                {{ /form:contact_us }}
+            </div>
+            <div class="w-full sm:w-1/2 p-6 mt-6">
+                <h2 class="text-4xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-16">
+                    {{ details_title }}
+                </h2>
+
+                <iframe class="w-full h-44 mb-8"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2359.335138396786!2d-0.31164968414638783!3d53.74791528006515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4878be0887a98c8d%3A0x4b35b1881b31cf02!2sCraven%20House%2C%20Craven%20St%20S%2C%20Hull%20HU9%201AP!5e0!3m2!1sen!2suk!4v1624967330555!5m2!1sen!2suk"
+                        style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+                <div class="flex flex-wrap -mx-4 overflow-hidden">
+                    <div class="my-4 px-4 w-1/2 overflow-hidden">
+                        <h3 class="text-xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-6">
+                            Opening Hours
+                        </h3>
+
+                        {{company:opening_hours}}
+                    </div>
+
+                    <div class="my-4 px-4 w-1/2 overflow-hidden">
+                        <h3 class="text-xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-6">
+                            Phone
+                        </h3>
+
+                        {{ company:contact_number }}
+                    </div>
+
+                    <div class="my-4 px-4 w-1/2 overflow-hidden">
+                        <h3 class="text-xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-6">
+                            Email
+                        </h3>
+
+                        <a href="mailto:{{company:sales_email}}" class="hover:underline">{{ company:sales_email }}</a>
+                    </div>
+
+                    <div class="my-4 px-4 w-1/2 overflow-hidden">
+                        <h3 class="text-xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-6">
+                            Address
+                        </h3>
+
+                        {{ company:address }}
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

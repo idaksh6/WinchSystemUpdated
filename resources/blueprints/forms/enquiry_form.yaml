@@ -1,0 +1,57 @@
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: name
+        field:
+          input_type: text
+          antlers: false
+          display: Name
+          type: text
+          icon: text
+          listable: hidden
+          validate:
+            - required
+      -
+        handle: company
+        field:
+          input_type: text
+          antlers: false
+          display: Company
+          type: text
+          icon: text
+          listable: hidden
+          validate:
+            - required
+      -
+        handle: telephone_number
+        field:
+          input_type: tel
+          antlers: false
+          display: 'Telephone Number'
+          type: text
+          icon: text
+          listable: hidden
+          validate:
+            - required
+      -
+        handle: email_address
+        field:
+          input_type: email
+          antlers: false
+          display: 'Email Address'
+          type: text
+          icon: text
+          listable: hidden
+          validate:
+            - required
+            - email
+      -
+        handle: product
+        field:
+          generate: true
+          display: Product
+          type: slug
+          icon: slug
+          listable: hidden

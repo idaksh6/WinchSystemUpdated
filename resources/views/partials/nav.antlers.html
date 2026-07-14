@@ -1,0 +1,129 @@
+<nav id="header" class="w-full z-30 top-0">
+    <div class="header-info w-full bg-white">
+        <div class="lg:container mx-auto flex flex-wrap items-center justify-between mt-0 lg:py-4">
+            <div class="flex items-center">
+                <a href="/">
+                    <img class="navigation-logo inline my-4 ml-4 md:m-0 transition-all duration-500 ease-in-out"
+                         src="{{branding:site_logo}}"
+                         alt="{{site:name}}">
+                </a>
+            </div>
+            <div class="lg:flex lg:items-center lg:w-auto hidden mt-2 lg:mt-0 bg-white p-4 lg:p-0 z-20">
+                <div class="flex transition-all duration-500 ease-in-out">
+                    <div class="px-3 overflow-hidden self-center">
+                        <img class="navigation-icon--phone inline" src="/images/icons/phone.svg" alt="Phone Icon">
+                    </div>
+                    <div class="px-3 overflow-hidden w-max">
+                        <p>Call us</p>
+                        <p class="font-semibold">
+                            <a href="tel:{{company:contact_number_link}}">{{company:contact_number}}</a>
+                        </p>
+                    </div>
+
+                    <div class="px-3 overflow-hidden self-center">
+                        <img class="navigation-icon--envelope inline" src="/images/icons/envelope.svg"
+                             alt="Envelope Icon">
+                    </div>
+                    <div class="px-3 overflow-hidden w-max">
+                        <p>Email us</p>
+                        <p class="font-semibold">
+                            <a href="mailto:{{company:sales_email}}">{{company:sales_email}}</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="open-nav" class="cursor-pointer block lg:hidden px-4 bg-green py-9">
+                <div class="focus:outline-none">
+                    <img class="navigation-icon--hamburger inline" src="/images/icons/hamburger.svg"
+                         alt="Mobile Navigation Icon">
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+<div class="header-nav w-full bg-green hidden lg:block sticky top-0 z-50">
+    <div class="container mx-auto flex flex-wrap justify-between mt-0">
+        <div class="lg:flex flex-1 text-white font-semibold">
+            {{ nav:main_navigation }}
+            <div class="group mr-3">
+                <a class="inline-block font-semibold no-underline self-center" href="{{url}}">
+                    <div
+                        class="nav-link py-5 px-3 border-b-4 {{ if is_current }}border-white {{ elseif current_uri | segment:1 === slug }}border-white {{ else }}border-transparent {{ endif }}hover:border-white hover:bg-green-dark transition-all duration-500 ease-in-out">
+                        {{ title }}
+                    </div>
+                </a>
+
+                {{ if children }}
+                <ul class="sub-nav absolute hidden pt-1 group-hover:block bg-green-dark text-white min-w-36">
+                    {{ children }}
+                    <li class="border-l-2 border-transparent hover:border-white">
+                        <a class="rounded-t py-2 px-4 font-semibold block whitespace-no-wrap" href="{{ url }}">
+                            {{ title }}
+                        </a>
+                    </li>
+                    {{ /children }}
+                </ul>
+                {{ /if }}
+
+            </div>
+            {{ /nav:main_navigation }}
+        </div>
+        <div class="nav-search py-2 my-1">
+            <form class="border-l-2 border-white pl-4" action="/search">
+                <input type="search" name="q" placeholder="Search"
+                       class="align-middle bg-transparent text-white focus:outline-none outline-none placeholder-white border-none focus:ring-transparent hide-clear"
+                       autocomplete="off" value="{{ get:q }}">
+                <button type="submit" class="align-middle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27.039" height="27.046" viewBox="0 0 27.039 27.046">
+                        <path
+                            d="M28.923,23.628l-4.24-4.241a3.847,3.847,0,0,0-4-.817l-1.409-1.407a8.962,8.962,0,1,0-7.314,3.8h0a8.921,8.921,0,0,0,5.205-1.668l1.377,1.379a3.726,3.726,0,0,0,.835,4.014l4.24,4.241a3.747,3.747,0,0,0,5.3-5.3ZM11.967,17.964a5.995,5.995,0,1,1,4.24-1.757,5.952,5.952,0,0,1-4.24,1.757ZM26.8,26.807a.753.753,0,0,1-1.061,0L21.5,22.565a.744.744,0,0,1-.219-.531A.756.756,0,0,1,21.5,21.5a.747.747,0,0,1,.531-.219.758.758,0,0,1,.531.219l4.24,4.241A.752.752,0,0,1,26.8,26.807Z"
+                            transform="translate(-2.979 -2.977)" fill="#fff"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+    {{ partial:product_breadcrumbs }}
+</div>
+
+<div id="close-nav" class="z-20 fixed top-0 bottom-0 right-0 left-0 bg-black opacity-25 cursor-pointer hidden"></div>
+<div id="mobile-nav"
+     class="z-30 fixed flex flex-col top-0 -right-80 w-80 bg-white h-full transform transition duration-200 ease-in-out">
+    <div class="flex items-center pl-5 h-20 bg-green">
+        <a href="/">
+            <img class="navigation-logo" src="{{branding:site_logo}}"
+                 alt="{{site:name}}">
+        </a>
+    </div>
+    <div class="overflow-y-auto overflow-x-hidden bg-green">
+        <ul class="flex flex-col py-6 px-6 space-y-6 text-white">
+            {{ nav:main_navigation }}
+            <li>
+                <a class="font-semibold no-underline text-xl" href="{{url}}">{{ title }}</a>
+            </li>
+            {{ /nav:main_navigation }}
+        </ul>
+    </div>
+    <div class="w-full p-4">
+        <div class="flex mb-4">
+            <div class="px-3 overflow-hidden self-center">
+                <img class="navigation-icon--phone inline" src="/images/icons/phone.svg" alt="Phone Icon">
+            </div>
+            <div class="px-3 overflow-hidden w-max">
+                <p>Call us</p>
+                <p class="font-semibold"><a href="tel:{{company:contact_number_link}}">{{company:contact_number}}</a></p>
+            </div>
+        </div>
+        <div class="flex">
+            <div class="px-3 overflow-hidden self-center">
+                <img class="navigation-icon--envelope inline" src="/images/icons/envelope.svg"
+                     alt="Envelope Icon">
+            </div>
+            <div class="px-3 overflow-hidden w-max">
+                <p>Email us</p>
+                <p class="font-semibold"><a href="mailto:{{company:sales_email}}">{{company:sales_email}}</a></p>
+            </div>
+        </div>
+    </div>
+</div>

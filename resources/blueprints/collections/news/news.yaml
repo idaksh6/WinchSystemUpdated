@@ -1,0 +1,140 @@
+title: News
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              validate:
+                - required
+          -
+            handle: content_section_1
+            field:
+              always_show_set_button: false
+              buttons:
+                - h2
+                - h3
+                - bold
+                - italic
+                - unorderedlist
+                - orderedlist
+                - removeformat
+                - quote
+                - anchor
+                - image
+                - table
+              save_html: false
+              toolbar_mode: fixed
+              link_noopener: false
+              link_noreferrer: false
+              target_blank: false
+              reading_time: false
+              fullscreen: true
+              allow_source: true
+              enable_input_rules: true
+              enable_paste_rules: true
+              display: 'Content Section 1'
+              type: bard
+              icon: bard
+              listable: hidden
+              container: assets
+          -
+            handle: image
+            field:
+              mode: grid
+              container: s3_storage
+              folder: news
+              restrict: true
+              allow_uploads: true
+              max_files: 1
+              display: Image
+              type: assets
+              icon: assets
+              listable: hidden
+          -
+            handle: picture_reference
+            field:
+              display: 'Picture Reference'
+              type: link
+              icon: link
+              listable: hidden
+          -
+            handle: content_section_2
+            field:
+              always_show_set_button: false
+              buttons:
+                - h2
+                - h3
+                - bold
+                - italic
+                - unorderedlist
+                - orderedlist
+                - removeformat
+                - quote
+                - anchor
+                - image
+                - table
+              save_html: false
+              toolbar_mode: fixed
+              link_noopener: false
+              link_noreferrer: false
+              target_blank: false
+              reading_time: false
+              fullscreen: true
+              allow_source: true
+              enable_input_rules: true
+              enable_paste_rules: true
+              display: 'Content Section 2'
+              type: bard
+              icon: bard
+              listable: hidden
+              container: assets
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate:
+                - required
+          -
+            handle: date
+            field:
+              mode: single
+              inline: false
+              full_width: false
+              columns: 1
+              rows: 1
+              time_enabled: false
+              time_seconds_enabled: false
+              type: date
+              display: Date
+              icon: date
+              listable: hidden
+              instructions_position: above
+              visibility: visible
+              hide_display: false
+  seo:
+    display: SEO
+    sections:
+      -
+        fields:
+          -
+            import: seo
+            prefix: seo_
+          -
+            handle: redirect
+            field:
+              display: Redirect
+              type: link
+              icon: link
+              listable: hidden

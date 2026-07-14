@@ -1,0 +1,12 @@
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: redirects
+        field:
+          mode: dynamic
+          display: Redirects
+          type: array
+          icon: array
+          listable: hidden

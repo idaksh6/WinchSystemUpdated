@@ -1,0 +1,24 @@
+{{ partial:page_hero }}
+
+<section class="mt-0 py-4 md:-mt-16">
+    <div class="container mx-auto">
+        <h1 class="w-full md:max-w-md text-2xl font-bold leading-relaxed text-gray-dark font-oswald uppercase text-center md:text-left">
+            {{ headline }}
+        </h1>
+    </div>
+</section>
+
+<section class="pb-40 bg-no-repeat bg-bottom-36 bg-contain" style="background-image: url('/images/line-waves.svg')">
+    <div class="container mx-auto">
+        <div class="flex flex-wrap -mx-3 overflow-hidden">
+            {{ taxonomy:industries }}
+            <a class="my-3 px-3 w-1/2 overflow-hidden text-center md:w-1/4" href="{{ url }}">
+                <div class="w-full h-48 bg-cover bg-center mb-4 rounded"
+                     style="background-image: url('{{ glide:image height='200' format='webp' }}')">
+                </div>
+                <p class="font-bold">{{ title }}</p>
+            </a>
+            {{ /taxonomy:industries }}
+        </div>
+    </div>
+</section>

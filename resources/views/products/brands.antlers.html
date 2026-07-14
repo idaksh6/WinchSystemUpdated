@@ -1,0 +1,23 @@
+{{ partial:page_hero header="{ category:title }" hero="{ category:hero }" }}
+<section class="mt-20 md:-mt-20 pb-20">
+    <div class="container mx-auto">
+        <div class="md:hidden">
+            <h1 class="text-4xl font-oswald font-bold leading-none uppercase text-green text-center mb-12">
+                {{category:title}}
+            </h1>
+        </div>
+
+        <div class="flex flex-wrap -mx-3 overflow-hidden justify-center">
+            {{ brands }}
+            <div class="my-3 px-4 w-1/2 overflow-hidden md:w-1/{{ brands | count }}">
+                <a href="/category/{{category:slug}}/{{slug}}">
+                    <div
+                        class="rounded drop-shadow-md text-center py-8 bg-white group">
+                        <img class="h-20 mx-auto group-hover:scale-110 transition-all duration-200 ease-in-out" src="{{ glide:image height='300'}}">
+                    </div>
+                </a>
+            </div>
+            {{ /brands }}
+        </div>
+    </div>
+</section>

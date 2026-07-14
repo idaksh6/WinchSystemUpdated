@@ -1,0 +1,80 @@
+<section class="p-12">
+    <div class="container mx-auto">
+       <div class="w-full flex flex-col md:flex-row ">
+	    <div class="w-full md:w-1/5 z-10">
+
+
+
+	  <h2 class="mb-2 font-bold">Tags:</h2>
+	
+
+<ul>
+{{ taxonomy from="tags" }}
+    <li><a href="/image_list{{ url }}">{{ title }}</a></li>
+	
+	
+{{ /taxonomy }}
+</ul>
+
+
+		</div>
+       <div class="w-full md:w-4/5 ">
+	  {{ collection:image_list  as="images"  }}
+        <div class="flex flex-wrap -mx-3 overflow-hidden mb-12">
+            {{ if no_results }}
+            <p>There are no images</p>
+            {{ else }}
+            {{ images }}
+            <button class="fade-in my-3 px-3 w-full overflow-hidden text-center md:w-1/3 z-10" onclick="show_object('m-{{slug}}')">
+                <div class="w-full h-48 bg-cover bg-center mb-4 rounded" style="background-image: url('{{thumbnail_image}}')">
+
+                </div>
+  
+
+            </button>
+			
+<div id="m-{{slug}}" class="modal-bg transition-opacity duration-500  opacity-0 pt-6 fixed w-full h-auto left-0 top-5 z-0 overflow-auto ">
+  <div class="modal-content relative m-auto bg-gray-100 w-4/5 shadow-lg">
+    <div class="p-4 bg-green-dark text-white">
+      <span class="closeBtn float-right text-lg font-bold hover:text-gray-500 no-underline cursor-pointer" onclick="hide_object('m-{{slug}}')">&times;</span>
+      <h2>Large Image</h2>
+    </div>
+    <div class="p-4">
+     {{ large_image }}
+ <img class="w-full block mx-auto  sm:block sm:w-full pam_img wow fadeInLeft" src="{{ url }} " alt="image" />
+   {{ /large_image }}
+    </div>
+    <div class="p-4 text-white bg-gray-500">
+      <h3>Modal Footer</h3>
+    </div>
+  </div>
+</div>
+
+            {{ /images }}
+            {{ /if }}
+        </div>
+
+        {{ /collection:image_list }}
+     </div>
+    </div>
+
+
+    </div>
+</section>
+
+<script>
+function show_object(sec){
+var modal = document.querySelector("#"+sec);
+modal.classList.remove('opacity-0');
+  modal.classList.remove('z-0');
+ modal.classList.add('opacity-100');
+  modal.classList.add('z-50');
+}
+function hide_object(sec){
+var modal = document.querySelector("#"+sec);
+ modal.classList.remove('opacity-100');
+  modal.classList.remove('z-50');
+  modal.classList.add('opacity-0');
+  modal.classList.add('z-0');
+}
+</script>

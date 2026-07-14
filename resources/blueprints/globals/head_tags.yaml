@@ -1,0 +1,213 @@
+sections:
+  scripts:
+    display: Scripts
+    fields:
+      -
+        handle: google_analytics_snippet
+        field:
+          theme: material
+          mode: javascript
+          indent_type: tabs
+          indent_size: 4
+          key_map: default
+          line_numbers: true
+          line_wrapping: true
+          display: 'Google Analytics Snippet (GA4)'
+          type: code
+          icon: code
+          listable: hidden
+          instructions: 'Please include start and end tags'
+      -
+        handle: google_tag_manager
+        field:
+          theme: material
+          mode: htmlmixed
+          indent_type: tabs
+          indent_size: 4
+          key_map: default
+          line_numbers: true
+          line_wrapping: true
+          display: 'Google Tag Manager'
+          type: code
+          icon: code
+          listable: hidden
+      -
+        handle: facebook_pixel
+        field:
+          theme: material
+          mode: htmlmixed
+          indent_type: tabs
+          indent_size: 4
+          key_map: default
+          line_numbers: true
+          line_wrapping: true
+          display: 'Facebook Pixel'
+          type: code
+          icon: code
+          listable: hidden
+      -
+        handle: bugherd_snippet
+        field:
+          theme: material
+          mode: htmlmixed
+          indent_type: tabs
+          indent_size: 4
+          key_map: default
+          line_numbers: true
+          line_wrapping: true
+          display: 'BugHerd Snippet'
+          type: code
+          icon: code
+          instructions: 'Please include start and end tags'
+          listable: hidden
+  favicons:
+    display: Favicons
+    fields:
+      -
+        handle: apple_touch_icon
+        field:
+          mode: grid
+          container: assets
+          folder: favicons
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Apple Touch Icon'
+          type: assets
+          icon: assets
+          instructions: 180x180
+          listable: hidden
+      -
+        handle: icon_32
+        field:
+          mode: grid
+          container: assets
+          folder: favicons
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Icon (32x32)'
+          type: assets
+          icon: assets
+          instructions: 32x32
+          listable: hidden
+      -
+        handle: icon_16
+        field:
+          mode: grid
+          container: assets
+          folder: favicons
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Icon (16x16)'
+          type: assets
+          icon: assets
+          instructions: 16x16
+          listable: hidden
+      -
+        handle: manifest
+        field:
+          mode: grid
+          container: assets
+          folder: favicons
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: Manifest
+          type: assets
+          icon: assets
+          listable: hidden
+      -
+        handle: mask_icon
+        field:
+          mode: grid
+          container: assets
+          folder: favicons
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Mask Icon'
+          type: assets
+          icon: assets
+          instructions: 'Safari Pinned Tab'
+          listable: hidden
+          width: 50
+      -
+        handle: mask_color
+        field:
+          theme: classic
+          lock_opacity: true
+          default_color_mode: HEXA
+          color_modes:
+            - hex
+          display: 'Mask Color'
+          type: color
+          icon: color
+          width: 50
+          listable: hidden
+          instructions: 'The color to display for the mask'
+      -
+        handle: shortcut_icon
+        field:
+          mode: grid
+          container: assets
+          folder: favicons
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Shortcut Icon'
+          type: assets
+          icon: assets
+          instructions: 'Icon .ico'
+          listable: hidden
+      -
+        handle: ms_tile_color
+        field:
+          swatches:
+            - 00A03D
+            - 16A03D
+            - 00501F
+            - 102A05
+          theme: classic
+          lock_opacity: true
+          default_color_mode: HEXA
+          color_modes:
+            - hex
+          display: 'MS Tile Color'
+          type: color
+          icon: color
+          instructions: 'Hex code'
+          listable: hidden
+      -
+        handle: ms_config
+        field:
+          mode: grid
+          container: assets
+          folder: favicons
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'MS Config'
+          type: assets
+          icon: assets
+          instructions: 'Browser Config .xml'
+          listable: hidden
+      -
+        handle: theme_color
+        field:
+          swatches:
+            - 00A03D
+            - 16A03D
+            - 00501F
+            - 102A05
+          theme: classic
+          lock_opacity: true
+          default_color_mode: HEXA
+          color_modes:
+            - hex
+          display: 'Theme Color'
+          type: color
+          icon: color
+          instructions: 'Hex code'
+          listable: hidden

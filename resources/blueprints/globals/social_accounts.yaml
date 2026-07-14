@@ -1,0 +1,91 @@
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: facebook_link
+        field:
+          display: 'Facebook Link'
+          type: link
+          icon: link
+          listable: hidden
+      -
+        handle: facebook_icon
+        field:
+          mode: grid
+          restrict: false
+          allow_uploads: true
+          max_files: 1
+          display: 'Facebook Icon'
+          type: assets
+          icon: assets
+          listable: hidden
+          container: assets
+      -
+        handle: twitter_link
+        field:
+          display: 'Twitter Link'
+          type: link
+          icon: link
+          listable: hidden
+          width: 66
+      -
+        handle: twitter_handle
+        field:
+          input_type: text
+          antlers: false
+          display: 'Twitter Handle'
+          type: text
+          icon: text
+          width: 33
+          listable: hidden
+      -
+        handle: twitter_icon
+        field:
+          mode: grid
+          container: assets
+          restrict: false
+          allow_uploads: true
+          max_files: 1
+          display: 'Twitter Icon'
+          type: assets
+          icon: assets
+          listable: hidden
+      -
+        handle: linkedin_link
+        field:
+          display: 'LinkedIn Link'
+          type: link
+          icon: link
+          listable: hidden
+      -
+        handle: linkedin_icon
+        field:
+          mode: grid
+          container: assets
+          restrict: false
+          allow_uploads: true
+          max_files: 1
+          display: 'LinkedIn Icon'
+          type: assets
+          icon: assets
+          listable: hidden
+      -
+        handle: youtube_link
+        field:
+          display: 'Youtube Link'
+          type: link
+          icon: link
+          listable: hidden
+      -
+        handle: youtube_icon
+        field:
+          mode: grid
+          container: assets
+          restrict: false
+          allow_uploads: true
+          max_files: 1
+          display: 'YouTube Icon'
+          type: assets
+          icon: assets
+          listable: hidden

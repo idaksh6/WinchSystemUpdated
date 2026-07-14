@@ -1,0 +1,37 @@
+title: SEO
+fields:
+  -
+    handle: page_title
+    field:
+      input_type: text
+      antlers: false
+      display: 'Page Title'
+      type: text
+      icon: text
+      listable: hidden
+  -
+    handle: meta_description
+    field:
+      input_type: text
+      antlers: false
+      display: 'Meta Description'
+      type: text
+      icon: text
+      listable: hidden
+  -
+    handle: canonical
+    field:
+      input_type: text
+      antlers: false
+      display: Canonical
+      type: text
+      icon: text
+      listable: hidden
+  -
+    handle: list_on_google
+    field:
+      display: 'List on Google'
+      type: toggle
+      icon: toggle
+      listable: hidden
+      default: true

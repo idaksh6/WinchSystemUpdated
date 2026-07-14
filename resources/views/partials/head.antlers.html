@@ -1,0 +1,22 @@
+<title>
+    {{ if !!seo_page_title }}
+        {{ seo_page_title }} | {{ site:name }}
+    {{ elseif !!title }}
+        {{ title }} | {{ site:name }}
+    {{ else }}
+        {{ site:name }}
+    {{ /if }}
+</title>
+
+<link rel="stylesheet" href="{{ mix src='css/tailwind.css' }}">
+<link rel="stylesheet" href="{{ mix src='css/site.css' }}">
+
+<script type="text/javascript" src="{{ mix src='/js/site.js' }}"></script>
+
+{{ partial:metas }}
+{{ partial:favicons }}
+
+{{if !!head_tags:google_analytics_snippet }}{{ head_tags:google_analytics_snippet }}{{ /if }}
+{{if !!head_tags:google_tag_manager }}{{ head_tags:google_tag_manager }}{{ /if }}
+{{if !!head_tags:facebook_pixel }}{{ head_tags:facebook_pixel }}{{ /if }}
+{{if !!head_tags:bugherd_snippet }}{{ head_tags:bugherd_snippet }}{{ /if }}

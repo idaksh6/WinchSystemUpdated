@@ -1,0 +1,26 @@
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: image
+        field:
+          mode: grid
+          container: assets
+          folder: opengraph
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: Image
+          type: assets
+          icon: assets
+          listable: hidden
+      -
+        handle: description
+        field:
+          character_limit: '200'
+          antlers: false
+          display: Description
+          type: textarea
+          icon: textarea
+          listable: hidden

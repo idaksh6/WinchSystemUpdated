@@ -1,0 +1,178 @@
+order: 4
+title: 'Services Testing'
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: title
+        field:
+          type: text
+          required: true
+          validate:
+            - required
+      -
+        handle: hero
+        field:
+          mode: grid
+          container: assets
+          folder: page_assets/heroes
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: Hero
+          type: assets
+          icon: assets
+          listable: hidden
+      -
+        handle: section_1_sub_title
+        field:
+          input_type: text
+          antlers: false
+          display: 'Section 1 Sub Title'
+          type: text
+          icon: text
+          listable: hidden
+      -
+        handle: section_1_title
+        field:
+          input_type: text
+          antlers: false
+          display: 'Section 1 Title'
+          type: text
+          icon: text
+          listable: hidden
+      -
+        handle: section_1_content
+        field:
+          always_show_set_button: false
+          buttons:
+            - h2
+            - h3
+            - bold
+            - italic
+            - unorderedlist
+            - orderedlist
+            - removeformat
+            - quote
+            - anchor
+            - image
+            - table
+          save_html: false
+          toolbar_mode: fixed
+          link_noopener: false
+          link_noreferrer: false
+          target_blank: false
+          reading_time: false
+          fullscreen: true
+          allow_source: true
+          enable_input_rules: true
+          enable_paste_rules: true
+          display: 'Section 1 Content'
+          type: bard
+          icon: bard
+          listable: hidden
+          container: assets
+      -
+        handle: section_1_image
+        field:
+          mode: grid
+          container: assets
+          folder: page_assets
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: 'Section 1 Image'
+          type: assets
+          icon: assets
+          listable: hidden
+      -
+        handle: section_2_sub_title
+        field:
+          input_type: text
+          antlers: false
+          display: 'Section 2 Sub Title'
+          type: text
+          icon: text
+          listable: hidden
+      -
+        handle: section_2_title
+        field:
+          input_type: text
+          antlers: false
+          display: 'Section 2 Title'
+          type: text
+          icon: text
+          listable: hidden
+      -
+        handle: section_2_content
+        field:
+          always_show_set_button: false
+          buttons:
+            - h2
+            - h3
+            - bold
+            - italic
+            - unorderedlist
+            - orderedlist
+            - removeformat
+            - quote
+            - anchor
+            - image
+            - table
+          save_html: false
+          toolbar_mode: fixed
+          link_noopener: false
+          link_noreferrer: false
+          target_blank: false
+          reading_time: false
+          fullscreen: true
+          allow_source: true
+          enable_input_rules: true
+          enable_paste_rules: true
+          display: 'Section 2 Content'
+          type: bard
+          icon: bard
+          listable: hidden
+          container: assets
+  sidebar:
+    display: Sidebar
+    fields:
+      -
+        handle: slug
+        field:
+          type: slug
+          required: true
+          localizable: true
+          validate:
+            - required
+      -
+        handle: parent
+        field:
+          type: entries
+          collections:
+            - pages
+          max_items: 1
+          listable: false
+          localizable: true
+      -
+        handle: template
+        field:
+          hide_partials: true
+          display: Template
+          type: template
+          icon: template
+          listable: hidden
+  seo:
+    display: SEO
+    fields:
+      -
+        import: seo
+        prefix: seo_
+      -
+        handle: redirect
+        field:
+          display: Redirect
+          type: link
+          icon: link
+          listable: hidden

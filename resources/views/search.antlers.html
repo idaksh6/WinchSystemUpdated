@@ -1,0 +1,25 @@
+<section class="p-12">
+    <div class="container mx-auto">
+        <h1 class="text-2xl font-oswald font-bold text-gray-darker uppercase mb-10">
+            Showing results for {{ get:q }}...
+        </h1>
+        <div class="flex flex-wrap overflow-hidden">
+            {{ search:results index="winch" as="results" limit="16" }}
+            {{ if no_results }}
+            <p>No results.</p>
+            {{ else }}
+            {{ results }}
+            <a class="my-3 px-3 w-1/2 overflow-hidden text-center md:w-1/4" href="{{ url }}">
+                <div class="bg-white p-4 h-44">
+                <div class="w-full h-full bg-contain bg-no-repeat bg-center mb-4 rounded"
+                   {{ if ! image:url == "" }} style="background-image: url('{{image:url}}')" {{ else }}style="background-image: url('{{images:0:url}}')"{{ /if }} >
+                </div>
+                </div>
+                <p class="font-bold">{{ title }}</p>
+            </a>
+            {{ /results }}
+            {{ /if }}
+            {{ /search:results }}
+        </div>
+    </div>
+</section>

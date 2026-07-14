@@ -1,0 +1,63 @@
+sections:
+  contact:
+    display: Contact
+    fields:
+      -
+        handle: contact_title
+        field:
+          input_type: text
+          antlers: false
+          display: 'Contact Title'
+          type: text
+          icon: text
+          listable: hidden
+      -
+        handle: contact_page
+        field:
+          display: 'Contact Page'
+          type: link
+          icon: link
+          listable: hidden
+      -
+        handle: contact_text
+        field:
+          input_type: text
+          antlers: false
+          display: 'Contact text'
+          type: text
+          icon: text
+          listable: hidden
+  footer_end:
+    display: 'Footer End'
+    fields:
+      -
+        handle: content
+        field:
+          antlers: false
+          display: Content
+          type: textarea
+          icon: textarea
+          listable: hidden
+      -
+        handle: accreditations
+        field:
+          mode: grid
+          restrict: false
+          allow_uploads: true
+          display: Accreditations
+          type: assets
+          icon: assets
+          listable: hidden
+          container: assets
+  copyrights:
+    display: Copyrights
+    fields:
+      -
+        handle: copyright_text
+        field:
+          input_type: text
+          antlers: false
+          display: 'Copyright text'
+          type: text
+          icon: text
+          listable: hidden

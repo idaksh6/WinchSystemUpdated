@@ -1,0 +1,45 @@
+title: Company
+data:
+  contact_number: '+44(0)1482 620991'
+  contact_number_link: '01482620991'
+  sales_email: sales@winchsystems.co.uk
+  address:
+    -
+      type: paragraph
+      content:
+        -
+          type: text
+          text: 'Craven House'
+        -
+          type: hard_break
+        -
+          type: text
+          text: 'Craven Street South'
+        -
+          type: hard_break
+        -
+          type: text
+          text: 'Hedon Road'
+        -
+          type: hard_break
+        -
+          type: text
+          text: Hull
+        -
+          type: hard_break
+        -
+          type: text
+          text: 'HU9 1AP'
+  opening_hours:
+    -
+      type: paragraph
+      content:
+        -
+          type: text
+          text: 'Open Mon - Fri 8:30am - 5pm'
+    -
+      type: paragraph
+      content:
+        -
+          type: text
+          text: 'Closed Sat, Sun and Bank Holidays'

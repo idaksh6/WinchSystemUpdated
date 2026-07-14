@@ -1,0 +1,12 @@
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: robots_txt
+        field:
+          antlers: false
+          display: Robots.txt
+          type: textarea
+          icon: textarea
+          listable: hidden

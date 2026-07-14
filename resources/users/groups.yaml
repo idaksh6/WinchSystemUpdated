@@ -1,0 +1,8 @@
+administrators:
+  title: Administrators
+  roles:
+    - admin
+users:
+  title: Users
+  roles:
+    - user

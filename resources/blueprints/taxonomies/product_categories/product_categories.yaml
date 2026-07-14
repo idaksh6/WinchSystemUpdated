@@ -1,0 +1,67 @@
+title: 'Product Categories'
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: title
+        field:
+          type: text
+          required: true
+          validate:
+            - required
+      -
+        handle: hero
+        field:
+          mode: grid
+          container: assets
+          folder: page_assets/heroes
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: Hero
+          type: assets
+          icon: assets
+          listable: hidden
+      -
+        handle: image
+        field:
+          mode: grid
+          restrict: true
+          allow_uploads: true
+          max_files: 1
+          display: Image
+          type: assets
+          icon: assets
+          listable: hidden
+          container: assets
+          folder: product_categories
+  sidebar:
+    display: Sidebar
+    fields:
+      -
+        handle: slug
+        field:
+          type: slug
+          required: true
+          validate:
+            - required
+      -
+        handle: ordering
+        field:
+          display: Ordering
+          type: integer
+          icon: integer
+          listable: hidden
+          validate:
+            - required
+      -
+        handle: brands
+        field:
+          mode: default
+          taxonomies:
+            - brand
+          display: Brands
+          type: terms
+          icon: taxonomy
+          listable: hidden

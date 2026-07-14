@@ -1,0 +1,38 @@
+---
+id: a31c2ed9-669d-4bd3-acec-f993a2b8a3ac
+blueprint: products
+title: 'COMEUP GTD1200 24v'
+description:
+  - '1,200Ib / 544kg 24v Hoist'
+  - '5.9 m/min Line pull (no load), 5.0 (full load)'
+  - '4.8mm x 18.3m Wire rope'
+  - '900w / 1.2hp Permanent magnet motor'
+  - 'Full metal 3 stage planetary gear train for greater pulling force'
+  - 'Submersible sealed contactor handles high amps and allows higher duty cycle'
+  - 'Mechanical spring brake and permanent motor dynamic brakes together'
+  - 'Provides an answer to the health and safety recommendations for manual lifting'
+part_number: '751375'
+brand: comeup
+product_categories:
+  - vehicle-winches
+product_industries:
+  - boat
+  - engineering-fabrication
+  - garage-bodyshop
+  - utilities
+  - tool-hire
+  - construction
+product_filters:
+  - hoist
+  - electric-24v
+breadcrumbs: 'TRUE'
+images:
+  - product_data/product_images/GTD1200.jpg
+updated_by: e3e4dffa-93a9-4ef3-bd37-d25d0a4001e2
+updated_at: 1644419243
+technical_specification_pdf: product_data/product_pdfs/GTD1200.pdf
+parts_pdf: product_data/product_pdfs/GTD1200_Parts.pdf
+accessories_pdf: product_data/product_pdfs/GTD-Accessories.pdf
+seo_list_on_google: true
+product_ordering: 1200
+---

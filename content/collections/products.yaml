@@ -1,0 +1,13 @@
+title: Products
+template: products/show
+layout: layout
+taxonomies:
+  0: product_categories
+  2: brand
+  3: product_filters
+revisions: false
+route: 'products/{slug}'
+sort_dir: asc
+date_behavior:
+  past: public
+  future: private

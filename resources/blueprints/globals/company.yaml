@@ -1,0 +1,103 @@
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: site_description
+        field:
+          antlers: false
+          display: 'Site Description'
+          type: textarea
+          icon: textarea
+          listable: hidden
+      -
+        handle: contact_number
+        field:
+          input_type: text
+          antlers: false
+          display: 'Contact Number'
+          type: text
+          icon: text
+          listable: hidden
+          width: 50
+          instructions: 'Display version'
+      -
+        handle: contact_number_link
+        field:
+          input_type: text
+          antlers: false
+          display: 'Contact number link'
+          type: text
+          icon: text
+          instructions: 'Friendly contact number for links'
+          width: 50
+          listable: hidden
+      -
+        handle: sales_email
+        field:
+          input_type: text
+          antlers: false
+          display: 'Sales Email'
+          type: text
+          icon: text
+          listable: hidden
+      -
+        handle: address
+        field:
+          always_show_set_button: false
+          buttons:
+            - h2
+            - h3
+            - bold
+            - italic
+            - unorderedlist
+            - orderedlist
+            - removeformat
+            - quote
+            - anchor
+            - image
+            - table
+          save_html: false
+          toolbar_mode: fixed
+          link_noopener: false
+          link_noreferrer: false
+          target_blank: false
+          reading_time: false
+          fullscreen: true
+          allow_source: true
+          enable_input_rules: true
+          enable_paste_rules: true
+          display: Address
+          type: bard
+          icon: bard
+          listable: hidden
+      -
+        handle: opening_hours
+        field:
+          always_show_set_button: false
+          buttons:
+            - h2
+            - h3
+            - bold
+            - italic
+            - unorderedlist
+            - orderedlist
+            - removeformat
+            - quote
+            - anchor
+            - image
+            - table
+          save_html: false
+          toolbar_mode: fixed
+          link_noopener: false
+          link_noreferrer: false
+          target_blank: false
+          reading_time: false
+          fullscreen: true
+          allow_source: true
+          enable_input_rules: true
+          enable_paste_rules: true
+          display: 'Opening Hours'
+          type: bard
+          icon: bard
+          listable: hidden

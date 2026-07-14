@@ -1,0 +1,3 @@
+<input class="w-full border-gray-lightest border-2 rounded p-2 mb-3 focus:outline-green"
+       type="{{ input_type ?? 'text' }}" name="{{ handle }}" {{ if placeholder }} placeholder="{{ placeholder }}"
+       {{ /if }}{{ if old }} value="{{ old }}"{{ /if }}{{ if validate|contains:required }} required{{ /if }}{{ if character_limit }} maxlength="{{ character_limit }}"{{ /if }}>

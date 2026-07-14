@@ -1,0 +1,5 @@
+title: SEO
+data:
+  robots_txt: |-
+    User-agent: *
+    Disallow:

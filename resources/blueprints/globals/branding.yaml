@@ -1,0 +1,27 @@
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: site_logo
+        field:
+          mode: grid
+          restrict: false
+          allow_uploads: true
+          max_files: 1
+          display: 'Site Logo'
+          type: assets
+          icon: assets
+          listable: hidden
+          container: assets
+      -
+        handle: site_logo_alternate
+        field:
+          mode: grid
+          restrict: false
+          allow_uploads: true
+          display: 'Site Logo Alternate'
+          type: assets
+          icon: assets
+          listable: hidden
+          container: assets

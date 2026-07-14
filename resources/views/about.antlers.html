@@ -1,0 +1,61 @@
+{{ partial:page_hero }}
+
+<section class="mt-0 py-4  md:-mt-16">
+    <div class="fade-in container mx-auto">
+        <div class="w-full lg:w-8/12">
+            <p class="text-gray-light text-sm font-semibold mb-2 uppercase">{{ about_us_subtitle }}</p>
+            <h1 class="text-4xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-4">
+                {{ about_us_title }}
+            </h1>
+            <div class="text-content">
+                {{ about_us }}
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="pb-6 md:pb-20 mt-0">
+    <div class="fade-in md:container mx-auto">
+        <div class="flex flex-wrap sm:flex-row relative">
+            <div class="w-full sm:w-1/2 p-6 mt-6 self-center select-none">
+                <div
+                    class="relative w-full h-80 md:h-110 mx-auto md:rounded-tl-lg md:rounded-br-lg md:rounded-tr-lg md:rounded-bl-16xl overflow-hidden bg-cover bg-center"
+                    style="background-image: url({{ glide:section_2_image height='400'}})">
+                </div>
+            </div>
+            <div class="w-full sm:w-1/2 p-6 mt-6 self-center">
+                <div class="align-middle">
+                    <h2 class="text-4xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-4">
+                        {{ section_2_title }}
+                    </h2>
+                    <div class="text-gray-600 mb-8 text-content">
+                        {{ section_2_content }}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="pb-6 md:pb-20 mt-0">
+    <div class="fade-in md:container mx-auto">
+        <div class="flex flex-wrap sm:flex-row relative">
+            <div class="w-full sm:w-1/2 p-6 mt-6 self-center">
+                <div class="align-middle">
+                    <h2 class="text-4xl text-gray-800 font-oswald font-bold leading-none uppercase text-green mb-4">
+                        {{ section_3_title }}
+                    </h2>
+                    <div class="text-gray-600 mb-8 text-content">
+                        {{ section_3_content }}
+                    </div>
+                </div>
+            </div>
+            <div class="w-full sm:w-1/2 p-6 mt-6 self-center select-none">
+                <div
+                    class="relative w-full h-80 md:h-110 mx-auto md:rounded-tl-lg md:rounded-br-lg md:rounded-bl-lg md:rounded-tr-16xl overflow-hidden bg-cover bg-center"
+                    style="background-image: url({{ glide:section_3_image height='400' }})">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
